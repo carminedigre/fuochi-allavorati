@@ -2,7 +2,7 @@
 
 > Guida al rito dei Fuochi Allavorati di Luogosano, in provincia di Avellino, Campania, Italia. Edizione 2026, dal 6 all’8 dicembre, con convegno il 5 dicembre alle 16:30 al Ristorante La Veduta di Sant’Angelo all’Esca.
 
-Le versioni Markdown sono generate dallo stesso HTML delle pagine pubblicate. Tutti gli orari sono locali, nel fuso Europe/Rome. Le locandine originali sono le fonti del programma. La pagina presenta informazioni di promozione turistica. Prezzi, parcheggi, accessibilità e modalità di partecipazione al contest fotografico non sono specificati nel materiale fornito.
+Le versioni Markdown sono generate dallo stesso HTML delle pagine pubblicate. Tutti gli orari sono locali, nel fuso Europe/Rome. Le locandine originali sono le fonti del programma. La pagina presenta informazioni di promozione turistica. Il contest fotografico è gratuito: modalità di partecipazione, voto e premi sono nella sezione contest e nel regolamento originale. Prezzi della manifestazione, parcheggi e accessibilità non sono specificati.
 
 ## Contenuti testuali
 
@@ -19,3 +19,6 @@ Le versioni Markdown sono generate dallo stesso HTML delle pagine pubblicate. Tu
 - [Locandina dei Fuochi Allavorati](https://fuochiallavorati.it/fuochi.jpg)
 - [Locandina del convegno](https://fuochiallavorati.it/convegno.jpg)
 - [Locandina della Tirata](https://fuochiallavorati.it/tirata.jpg)
+- [Locandina contest fotografico](https://fuochiallavorati.it/contest-fotografico.jpg)
+- [Regolamento contest, pagina 1](https://fuochiallavorati.it/contest-regolamento-1.jpg)
+- [Regolamento contest, pagina 2](https://fuochiallavorati.it/contest-regolamento-2.jpg)

@@ -115,7 +115,7 @@ const english = italian.split(/(<script\b[\s\S]*?<\/script>)/i).map(part => {
       return text ? token.replace(text, escapeHtml(translate(text))) : token;
     }
     return token
-      .replace(/aria-label="([^"]*)"/g, (_, value) => `aria-label="${escapeHtml(translate(value))}"`)
+      .replace(/(aria-label|alt)="([^"]*)"/g, (_, name, value) => `${name}="${escapeHtml(translate(value))}"`)
       .replace(/\b(href|src)="([^"]+)"/g, (match, name, value) => {
         if (/^(?:[a-z]+:|\/|#)/i.test(value)) return match;
         if (value === 'en/') return `${name}="./"`;
@@ -135,7 +135,7 @@ await writeFile(new URL('en/index.html', root), english);
 // Generate text from the same HTML as the published pages to keep facts in sync.
 function markdownPage(html, language) {
   const url = language === 'it' ? siteUrl : `${siteUrl}en/`;
-  const sections = [...html.matchAll(/<section\b[^>]*id="(?:rito|programma|luogosano|visita)"[^>]*>([\s\S]*?)<\/section>/g)]
+  const sections = [...html.matchAll(/<section\b[^>]*id="(?:rito|programma|contest|luogosano|visita)"[^>]*>([\s\S]*?)<\/section>/g)]
     .map(match => match[1]).join('\n\n');
   const decode = text => text.replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&lt;', '<').replaceAll('&gt;', '>');
   const text = sections
@@ -185,7 +185,7 @@ await writeFile(new URL('llms.txt', root), `# Fuochi Allavorati · Luogosano
 
 > Guida al rito dei Fuochi Allavorati di Luogosano, in provincia di Avellino, Campania, Italia. Edizione 2026, dal 6 all’8 dicembre, con convegno il 5 dicembre alle 16:30 al Ristorante La Veduta di Sant’Angelo all’Esca.
 
-Le versioni Markdown sono generate dallo stesso HTML delle pagine pubblicate. Tutti gli orari sono locali, nel fuso Europe/Rome. Le locandine originali sono le fonti del programma. La pagina presenta informazioni di promozione turistica. Prezzi, parcheggi, accessibilità e modalità di partecipazione al contest fotografico non sono specificati nel materiale fornito.
+Le versioni Markdown sono generate dallo stesso HTML delle pagine pubblicate. Tutti gli orari sono locali, nel fuso Europe/Rome. Le locandine originali sono le fonti del programma. La pagina presenta informazioni di promozione turistica. Il contest fotografico è gratuito: modalità di partecipazione, voto e premi sono nella sezione contest e nel regolamento originale. Prezzi della manifestazione, parcheggi e accessibilità non sono specificati.
 
 ## Contenuti testuali
 
@@ -202,6 +202,9 @@ Le versioni Markdown sono generate dallo stesso HTML delle pagine pubblicate. Tu
 - [Locandina dei Fuochi Allavorati](${siteUrl}fuochi.jpg)
 - [Locandina del convegno](${siteUrl}convegno.jpg)
 - [Locandina della Tirata](${siteUrl}tirata.jpg)
+- [Locandina contest fotografico](${siteUrl}contest-fotografico.jpg)
+- [Regolamento contest, pagina 1](${siteUrl}contest-regolamento-1.jpg)
+- [Regolamento contest, pagina 2](${siteUrl}contest-regolamento-2.jpg)
 `);
 await writeFile(new URL('robots.txt', root), `User-agent: *\nAllow: /\n\nSitemap: ${siteUrl}sitemap.xml\n`);
 const urls = ['', 'en/'].map(path => `  <url>

@@ -64,11 +64,67 @@ Intervengono Mariacarmela Serluca, Teodoro Boccuzzi, Domenico Biancardi, Luigi B
 
 ### Martedì 8 dicembre
 
-- **NELLA GIORNATA — Contest fotografico sui Fuochi Allavorati**. A cura della Pro Loco Luogosano APS · Orario non indicato in locandina.
+- **NELLA GIORNATA — Contest fotografico sui Fuochi Allavorati**. Invio foto entro le 16:00 · Voto social dalle 20:00. [Scopri il contest e il regolamento](https://fuochiallavorati.it/#contest)
 
 - **18:30 — Musica live**. Piazza A. De Gasperi
 
 Programma tratto dalla locandina dell’evento. [Guarda la locandina completa ↗](https://fuochiallavorati.it/fuochi.jpg)
+
+## Il nostro fuoco merita di essere raccontato.
+
+Contest fotografico Fuochi Allavorati, organizzato dalla Pro Loco Luogosano APS. Scatta, emoziona, vinci: tre categorie per raccontare il fuoco e la comunità.
+
+[Pagina Facebook della Pro Loco](https://www.facebook.com/profile.php?id=61592197564515)
+
+[Apri la locandina originale](https://fuochiallavorati.it/contest-fotografico.jpg)
+
+### Come partecipare
+
+La partecipazione è gratuita e riservata ai proprietari e realizzatori maggiorenni dei fuochi che partecipano alla manifestazione del 7 dicembre 2026 a Luogosano.
+
+Invia al massimo una foto originale per categoria, scattata durante l’evento, entro l’8 dicembre 2026 alle ore 16:00.
+
+Invio via email a [associazioneprolocoluogosano@gmail.com](mailto:associazioneprolocoluogosano@gmail.com)
+
+Denomina ogni foto secondo il formato indicato nel regolamento: NomeFuoco_NomeProprietario_Cat1/Cat2/Cat3
+
+Le foto saranno pubblicate nell’album ufficiale della pagina Facebook della Pro Loco: partecipando si autorizza la pubblicazione sui canali social.
+
+### Le tre categorie
+
+Emozione di Fuoco: il fuoco nel momento culminante o notturno, il calore, le scintille, i volti e i giochi d’ombra che raccontano l’atmosfera della festa.
+
+Identità e Tradizione: persone riunite intorno al fuoco, condivisione e legame tra comunità, antiche tradizioni, vie e piazze del borgo.
+
+Dettaglio Tecnico: preparazione e costruzione della struttura lignea, prima o durante l’accensione; precisione, proporzioni, disposizione della legna, pulizia del lavoro e complessità o correttezza tradizionale del metodo.
+
+### Come votare e come si vince
+
+Il pubblico vota con i “Mi piace” alle singole foto, per categoria, sulla pagina Facebook ufficiale della Pro Loco: dall’8 dicembre 2026 alle ore 20:00 al 12 dicembre 2026 alle ore 16:00.
+
+Una giuria tecnica composta da un numero dispari di membri della Pro Loco assegna a ogni fotografia un punteggio da 1 a 10. Il punteggio finale è la somma del voto social e del voto della giuria. Vince il punteggio complessivo più alto in ciascuna categoria.
+
+Se un concorrente arriva primo in più categorie, vince soltanto quella in cui ha ottenuto il punteggio più alto; nell’altra il premio passa al concorrente successivo in classifica.
+
+### Premi e premiazione
+
+1° premio: buono spesa da 50,00 € offerto dalla macelleria Di Napoli.
+
+2° premio: caciocavallo offerto dall’alimentari Il Pozzo.
+
+3° premio: tris di bottiglie di vino offerto dalla Tenuta Cavalier Pepe.
+
+Il regolamento elenca i tre premi senza indicare un abbinamento alle singole categorie.
+
+Premiazione il 13 dicembre 2026 in chiesa, dopo la messa delle ore 11:00. Tutti gli orari sono locali di Luogosano (Europe/Rome).
+
+### Regolamento originale completo (2 pagine)
+
+Consulta le due pagine originali fornite dalla Pro Loco, con categorie, condizioni, votazione e premi.
+
+[Apri pagina 1](https://fuochiallavorati.it/contest-regolamento-1.jpg)
+
+[Apri pagina 2](https://fuochiallavorati.it/contest-regolamento-2.jpg)
 
 ## Vieni per i fuochi. Resta per noi.
 
@@ -92,7 +148,7 @@ Il 6 dicembre: tirata re lo cippo, accensione dell’Albero, concerto, DJ set e 
 
 ### Dove posso leggere tutti i dettagli?
 
-Consulta la [locandina completa](https://fuochiallavorati.it/fuochi.jpg). Indicazioni su parcheggi, accessibilità, eventuali costi e modalità del contest non sono riportate nel materiale disponibile.
+Consulta la [locandina completa](https://fuochiallavorati.it/fuochi.jpg). Per partecipare e votare consulta la sezione contest. Parcheggi, accessibilità ed eventuali costi della manifestazione non sono specificati.
 
 Informazioni tratte dalla pagina e dalle locandine fornite. Pagina di promozione turistica. Le parti coperte dalle scritte nella foto di apertura sono state ricostruite con IA. Il programma completo del convegno è nella locandina originale.
 

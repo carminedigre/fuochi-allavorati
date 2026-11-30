@@ -64,11 +64,67 @@ Additional speakers include Mariacarmela Serluca, Teodoro Boccuzzi, Domenico Bia
 
 ### Tuesday 8 December
 
-- **DURING THE DAY — Fuochi Allavorati photography contest**. Organised by Pro Loco Luogosano APS · Time not specified on the poster.
+- **DURING THE DAY — Fuochi Allavorati photography contest**. Submit photos by 16:00 · Social voting opens at 20:00. [Contest details and rules](https://fuochiallavorati.it/en/#contest)
 
 - **18:30 — Live music**. Piazza A. De Gasperi
 
 Programme taken from the event poster. All times are local (Italy). [View the full poster (Italian) ↗](https://fuochiallavorati.it/fuochi.jpg)
+
+## Our fire deserves to be captured.
+
+The Fuochi Allavorati photography contest, organised by Pro Loco Luogosano APS. Capture, inspire, win: three categories celebrating the fires and the community.
+
+[Pro Loco Facebook page](https://www.facebook.com/profile.php?id=61592197564515)
+
+[Open the original poster (Italian)](https://fuochiallavorati.it/contest-fotografico.jpg)
+
+### How to enter
+
+Entry is free and open to adult owners and builders of the bonfires taking part in the event on 7 December 2026 in Luogosano.
+
+Submit at most one original photo per category, taken during the event, by 16:00 on 8 December 2026.
+
+Email entries to [associazioneprolocoluogosano@gmail.com](mailto:associazioneprolocoluogosano@gmail.com)
+
+Name each photo using the format specified in the rules: NomeFuoco_NomeProprietario_Cat1/Cat2/Cat3
+
+Photos will be published in the official album on the Pro Loco Facebook page. Entering authorises publication on its social channels.
+
+### The three categories
+
+Emozione di Fuoco: the fire at its peak or at night, its warmth, sparks, faces and shadows conveying the atmosphere of the celebration.
+
+Identità e Tradizione: people gathering around the fire, sharing and the bond between the community, old traditions and village streets and squares.
+
+Dettaglio Tecnico: preparation and construction of the wooden structure, before or during lighting; precision, proportions, wood arrangement, workmanship and the complexity or traditional correctness of the method.
+
+### Voting and choosing the winners
+
+The public votes by liking individual photos in each category on the official Pro Loco Facebook page, from 20:00 on 8 December 2026 until 16:00 on 12 December 2026.
+
+A technical jury with an odd number of Pro Loco members scores each photograph from 1 to 10. The final score is the sum of the social vote and the jury vote. The highest total in each category wins.
+
+If an entrant ranks first in more than one category, they win only the category in which they achieved their highest score; in the other category the prize goes to the next entrant in the ranking.
+
+### Prizes and award ceremony
+
+1st prize: a €50 shopping voucher from Di Napoli butcher’s shop.
+
+2nd prize: caciocavallo cheese from Il Pozzo grocery shop.
+
+3rd prize: three bottles of wine from Tenuta Cavalier Pepe.
+
+The rules list these three prizes without assigning them to specific categories.
+
+The award ceremony takes place in church on 13 December 2026 after the 11:00 Mass. All times are local to Luogosano (Europe/Rome).
+
+### Full original rules (2 pages, Italian)
+
+Read the two original pages supplied by the Pro Loco, covering categories, entry conditions, voting and prizes.
+
+[Open page 1](https://fuochiallavorati.it/contest-regolamento-1.jpg)
+
+[Open page 2](https://fuochiallavorati.it/contest-regolamento-2.jpg)
 
 ## Come for the fires. Stay for the people.
 
@@ -92,7 +148,7 @@ Bring the people you love. There is a place for you by the fire.
 
 ### Where can I find all the details?
 
-See the [full poster (in Italian)](https://fuochiallavorati.it/fuochi.jpg). Parking, accessibility, any admission fees and contest entry details are not specified in the available material.
+See the [full poster (in Italian)](https://fuochiallavorati.it/fuochi.jpg). Per partecipare e votare consulta la sezione contest. Parcheggi, accessibilità ed eventuali costi della manifestazione non sono specificati.
 
 Information comes from the page and supplied posters. This is a tourism promotion page. Areas covered by lettering in the hero photo were reconstructed using AI. The full conference programme is in the original poster.
 
