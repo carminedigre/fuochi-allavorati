@@ -165,3 +165,36 @@ header nav a{display:inline-flex;align-items:center;min-height:44px}.hero-copy,.
 .contest-rules summary{font-size:18px}
 .contest-documents{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 @media(max-width:760px){.contest-layout,.contest-documents{grid-template-columns:minmax(0,1fr)}.contest-layout{gap:28px}.contest-poster{max-width:450px}.contest h2{font-size:42px}}
+
+.passport {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .8fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 72px);
+  border-top: 1px solid var(--line);
+}
+
+.passport-copy p:not(.eyebrow) {
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.passport-copy a {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.passport-poster {
+  margin: 0;
+  max-width: 460px;
+}
+
+.passport-poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 760px) {
+  .passport { grid-template-columns: minmax(0, 1fr); }
+}

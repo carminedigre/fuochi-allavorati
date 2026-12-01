@@ -135,7 +135,7 @@ await writeFile(new URL('en/index.html', root), english);
 // Generate text from the same HTML as the published pages to keep facts in sync.
 function markdownPage(html, language) {
   const url = language === 'it' ? siteUrl : `${siteUrl}en/`;
-  const sections = [...html.matchAll(/<section\b[^>]*id="(?:rito|programma|contest|luogosano|visita)"[^>]*>([\s\S]*?)<\/section>/g)]
+  const sections = [...html.matchAll(/<section\b[^>]*id="(?:rito|programma|contest|luogosano|passaporto|visita)"[^>]*>([\s\S]*?)<\/section>/g)]
     .map(match => match[1]).join('\n\n');
   const decode = text => text.replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&lt;', '<').replaceAll('&gt;', '>');
   const text = sections
@@ -202,6 +202,7 @@ Le versioni Markdown sono generate dallo stesso HTML delle pagine pubblicate. Tu
 - [Locandina dei Fuochi Allavorati](${siteUrl}fuochi.jpg)
 - [Locandina del convegno](${siteUrl}convegno.jpg)
 - [Locandina della Tirata](${siteUrl}tirata.jpg)
+- [Locandina del Passaporto Irpino](${siteUrl}passaporto-irpino.jpg)
 - [Locandina contest fotografico](${siteUrl}contest-fotografico.jpg)
 - [Regolamento contest, pagina 1](${siteUrl}contest-regolamento-1.jpg)
 - [Regolamento contest, pagina 2](${siteUrl}contest-regolamento-2.jpg)
@@ -215,6 +216,7 @@ const urls = ['', 'en/'].map(path => `  <url>
     <image:image><image:loc>${siteUrl}fuochi.jpg</image:loc></image:image>
     <image:image><image:loc>${siteUrl}convegno.jpg</image:loc></image:image>
     <image:image><image:loc>${siteUrl}tirata.jpg</image:loc></image:image>
+    <image:image><image:loc>${siteUrl}passaporto-irpino.jpg</image:loc></image:image>
   </url>`);
 await writeFile(new URL('sitemap.xml', root), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">

@@ -1,5 +1,17 @@
 // Shared translations used by scripts/build-seo.mjs to render the English page.
 const translations = {
+"Timbro del Passaporto Irpino · 6–8 dicembre": "Passaporto Irpino stamp · 6–8 December",
+"6–8 DICEMBRE 2026 · LUOGOSANO": "6–8 DECEMBER 2026 · LUOGOSANO",
+"Il timbro di Luogosano.": "The Luogosano stamp.",
+"Porta il tuo Passaporto Irpino ai Fuochi Allavorati e aggiungi una tappa al tuo viaggio tra i comuni dell’Irpinia. Il timbro, disegnato per la festa, ha al centro lo stemma di Luogosano.": "Bring your Passaporto Irpino to the Fuochi Allavorati and add a stop to your journey through Irpinia’s towns. The stamp was designed for the festival and features Luogosano’s coat of arms.",
+"Dove e quando": "Where and when",
+"Porta il passaporto al punto info dedicato in": "Bring your passport to the dedicated information point in",
+"Un grazie a": "Thanks to",
+"per il Passaporto Irpino, un progetto che unisce il tifo e la scoperta del territorio.": "for Passaporto Irpino, a project that brings football fans and local discovery together.",
+"Passaporto Irpino e timbro dei Fuochi Allavorati 2026 con lo stemma di Luogosano": "Passaporto Irpino and the 2026 Fuochi Allavorati stamp featuring Luogosano’s coat of arms",
+"Apri la locandina del Passaporto Irpino": "Open the Passaporto Irpino poster",
+". Il timbro è disponibile il 6, 7 e 8 dicembre 2026, solo durante i Fuochi Allavorati.": ". The stamp is available on 6, 7 and 8 December 2026, only during the Fuochi Allavorati.",
+"e": "and",
 "Contest fotografico Fuochi Allavorati, organizzato dalla Pro Loco Luogosano APS. Scatta, emoziona, vinci: tre categorie per raccontare il fuoco e la comunità.":"The Fuochi Allavorati photography contest, organised by Pro Loco Luogosano APS. Capture, inspire, win: three categories celebrating the fires and the community.",
 "Pagina Facebook della Pro Loco":"Pro Loco Facebook page",
 "Locandina del contest fotografico Fuochi Allavorati 2026":"Fuochi Allavorati 2026 photography contest poster (Italian)",

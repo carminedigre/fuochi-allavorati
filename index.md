@@ -68,6 +68,8 @@ Intervengono Mariacarmela Serluca, Teodoro Boccuzzi, Domenico Biancardi, Luigi B
 
 - **18:30 — Musica live**. Piazza A. De Gasperi
 
+[Timbro del Passaporto Irpino · 6–8 dicembre](https://fuochiallavorati.it/#passaporto)
+
 Programma tratto dalla locandina dell’evento. [Guarda la locandina completa ↗](https://fuochiallavorati.it/fuochi.jpg)
 
 ## Il nostro fuoco merita di essere raccontato.
@@ -133,6 +135,18 @@ Il tuo viaggio ha una destinazione: Luogosano, in provincia di Avellino. Nei gio
 Il 7 dicembre passeggia per il paese, incontra i fuochi uno per uno e ritrova il piacere di stare insieme.
 
 [Trova Luogosano sulla mappa ↗](https://www.google.com/maps/search/?api=1&query=Luogosano+Avellino+Italia)
+
+## Passaporto Irpino Il timbro di Luogosano.
+
+Porta il tuo Passaporto Irpino ai Fuochi Allavorati e aggiungi una tappa al tuo viaggio tra i comuni dell’Irpinia. Il timbro, disegnato per la festa, ha al centro lo stemma di Luogosano.
+
+### Dove e quando
+
+Porta il passaporto al punto info dedicato in [Piazza Alcide De Gasperi](https://www.google.com/maps/search/?api=1&query=Piazza+Alcide+De+Gasperi+Luogosano). Il timbro è disponibile il 6, 7 e 8 dicembre 2026, solo durante i Fuochi Allavorati.
+
+Un grazie a [U.S. Avellino 1912](https://www.facebook.com/usavellino1912official), [Provincia di Avellino](https://www.facebook.com/profile.php?id=100076659853738) e [Sistema Irpinia](https://www.facebook.com/sistemairpiniaofficial) per il Passaporto Irpino, un progetto che unisce il tifo e la scoperta del territorio.
+
+[Apri la locandina del Passaporto Irpino](https://fuochiallavorati.it/passaporto-irpino.jpg)
 
 ## Non da spettatori. Da parte di noi.
 

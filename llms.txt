@@ -19,6 +19,7 @@ Le versioni Markdown sono generate dallo stesso HTML delle pagine pubblicate. Tu
 - [Locandina dei Fuochi Allavorati](https://fuochiallavorati.it/fuochi.jpg)
 - [Locandina del convegno](https://fuochiallavorati.it/convegno.jpg)
 - [Locandina della Tirata](https://fuochiallavorati.it/tirata.jpg)
+- [Locandina del Passaporto Irpino](https://fuochiallavorati.it/passaporto-irpino.jpg)
 - [Locandina contest fotografico](https://fuochiallavorati.it/contest-fotografico.jpg)
 - [Regolamento contest, pagina 1](https://fuochiallavorati.it/contest-regolamento-1.jpg)
 - [Regolamento contest, pagina 2](https://fuochiallavorati.it/contest-regolamento-2.jpg)
