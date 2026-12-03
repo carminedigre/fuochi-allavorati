@@ -1,5 +1,14 @@
 // Shared translations used by scripts/build-seo.mjs to render the English page.
 const translations = {
+"Il Pino Irpino · Solidarietà in piazza": "Il Pino Irpino · Solidarity in the square",
+"Ritrovo in Piazza Alcide De Gasperi alle 16:00; arrivo del Pino Irpino e consegna dei beni alle 16:37. La Pro Loco Luogosano APS aderisce alla 13ª edizione con la raccolta “MAGNA (IR)PINO”, la “Colazione contadina” di prodotti locali e una “Pallina d’autore” di Vito Ferrante con un piccolo Fuoco Allavorato.": "Meet in Piazza Alcide De Gasperi at 16:00; Il Pino Irpino arrives and donations are handed over at 16:37. Pro Loco Luogosano APS joins the 13th edition with the “MAGNA (IR)PINO” food drive, a “Colazione contadina” welcome table of local specialities, and a handcrafted ornament by Vito Ferrante featuring a miniature Fuoco Allavorato.",
+"Dona alimenti non deperibili prodotti ed etichettati in Irpinia, senza confezioni in vetro: saranno distribuiti alle famiglie in difficoltà tramite le Caritas.": "Donate non-perishable food produced and labelled in Irpinia, with no glass packaging: donations will reach families in need through Caritas.",
+"Punti di raccolta: Alimentari “Il Pozzo” negli orari di apertura; sede Pro Loco in Piazza Alcide De Gasperi il 27 e 29 novembre e il 4 dicembre, dalle 9:00 alle 12:00.": "Collection points: Alimentari “Il Pozzo” during opening hours; Pro Loco headquarters in Piazza Alcide De Gasperi on 27 and 29 November and 4 December, from 09:00 to 12:00.",
+"Informazioni sulla raccolta solidale ↗": "Food drive information ↗",
+"SOLIDARIETÀ": "SOLIDARITY",
+"Programma tratto dalla locandina e dagli aggiornamenti della Pro Loco.": "Programme taken from the event poster and Pro Loco updates. All times are local (Italy).",
+"Il 6 dicembre: tirata re lo cippo, accensione dell’Albero, concerto, DJ set e stand enogastronomici. Il 7: ritrovo solidale con Il Pino Irpino alle 16:00 in Piazza Alcide De Gasperi, poi fuochi nei rioni e musica itinerante. L’8: contest fotografico e musica live alle 18:30 in Piazza A. De Gasperi.": "6 December: tirata re lo cippo, Christmas tree lighting, a concert, a DJ set, and food and wine stalls. 7 December: a charity gathering with Il Pino Irpino at 16:00 in Piazza Alcide De Gasperi, followed by neighbourhood bonfires and roaming musicians. 8 December: a photography contest and live music at 18:30 in Piazza A. De Gasperi.",
+
 "Timbro del Passaporto Irpino · 6–8 dicembre": "Passaporto Irpino stamp · 6–8 December",
 "6–8 DICEMBRE 2026 · LUOGOSANO": "6–8 DECEMBER 2026 · LUOGOSANO",
 "Il timbro di Luogosano.": "The Luogosano stamp.",

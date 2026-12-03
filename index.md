@@ -58,6 +58,8 @@ Intervengono Mariacarmela Serluca, Teodoro Boccuzzi, Domenico Biancardi, Luigi B
 
 ### Lunedì 7 dicembre
 
+- **16:00 — Il Pino Irpino · Solidarietà in piazza**. Ritrovo in Piazza Alcide De Gasperi alle 16:00; arrivo del Pino Irpino e consegna dei beni alle 16:37. La Pro Loco Luogosano APS aderisce alla 13ª edizione con la raccolta “MAGNA (IR)PINO”, la “Colazione contadina” di prodotti locali e una “Pallina d’autore” di Vito Ferrante con un piccolo Fuoco Allavorato. Dona alimenti non deperibili prodotti ed etichettati in Irpinia, senza confezioni in vetro: saranno distribuiti alle famiglie in difficoltà tramite le Caritas. Punti di raccolta: Alimentari “Il Pozzo” negli orari di apertura; sede Pro Loco in Piazza Alcide De Gasperi il 27 e 29 novembre e il 4 dicembre, dalle 9:00 alle 12:00. [Informazioni sulla raccolta solidale ↗](https://irpiniativogliobene.it/raccolta26/)
+
 - **LA SERA — La notte dei fuochi**. Per tutta la serata fuochi accesi nei rioni. Passeggia per il paese e scoprili, uno per uno.
 
 - **ITINERANTE — La musica incontra il fuoco**. Due gruppi di musica popolare itinerante tra i fuochi.
@@ -70,7 +72,7 @@ Intervengono Mariacarmela Serluca, Teodoro Boccuzzi, Domenico Biancardi, Luigi B
 
 [Timbro del Passaporto Irpino · 6–8 dicembre](https://fuochiallavorati.it/#passaporto)
 
-Programma tratto dalla locandina dell’evento. [Guarda la locandina completa ↗](https://fuochiallavorati.it/fuochi.jpg)
+Programma tratto dalla locandina e dagli aggiornamenti della Pro Loco. [Guarda la locandina completa ↗](https://fuochiallavorati.it/fuochi.jpg)
 
 ## Il nostro fuoco merita di essere raccontato.
 
@@ -158,7 +160,7 @@ Porta chi ami. Al fuoco, c’è posto anche per te.
 
 ### Cosa trovo nel programma?
 
-Il 6 dicembre: tirata re lo cippo, accensione dell’Albero, concerto, DJ set e stand enogastronomici. Il 7: fuochi nei rioni e musica itinerante. L’8: contest fotografico e musica live alle 18:30 in Piazza A. De Gasperi.
+Il 6 dicembre: tirata re lo cippo, accensione dell’Albero, concerto, DJ set e stand enogastronomici. Il 7: ritrovo solidale con Il Pino Irpino alle 16:00 in Piazza Alcide De Gasperi, poi fuochi nei rioni e musica itinerante. L’8: contest fotografico e musica live alle 18:30 in Piazza A. De Gasperi.
 
 ### Dove posso leggere tutti i dettagli?
 

@@ -58,6 +58,8 @@ Additional speakers include Mariacarmela Serluca, Teodoro Boccuzzi, Domenico Bia
 
 ### Monday 7 December
 
+- **16:00 — Il Pino Irpino · Solidarity in the square**. Meet in Piazza Alcide De Gasperi at 16:00; Il Pino Irpino arrives and donations are handed over at 16:37. Pro Loco Luogosano APS joins the 13th edition with the “MAGNA (IR)PINO” food drive, a “Colazione contadina” welcome table of local specialities, and a handcrafted ornament by Vito Ferrante featuring a miniature Fuoco Allavorato. Donate non-perishable food produced and labelled in Irpinia, with no glass packaging: donations will reach families in need through Caritas. Collection points: Alimentari “Il Pozzo” during opening hours; Pro Loco headquarters in Piazza Alcide De Gasperi on 27 and 29 November and 4 December, from 09:00 to 12:00. [Food drive information ↗](https://irpiniativogliobene.it/raccolta26/)
+
 - **EVENING — The night of the bonfires**. Bonfires burn throughout the evening in the village neighbourhoods. Walk through the village and discover them, one by one.
 
 - **ROAMING — Music meets the fire**. Two folk music groups roam between the bonfires.
@@ -70,7 +72,7 @@ Additional speakers include Mariacarmela Serluca, Teodoro Boccuzzi, Domenico Bia
 
 [Passaporto Irpino stamp · 6–8 December](https://fuochiallavorati.it/en/#passaporto)
 
-Programme taken from the event poster. All times are local (Italy). [View the full poster (Italian) ↗](https://fuochiallavorati.it/fuochi.jpg)
+Programme taken from the event poster and Pro Loco updates. All times are local (Italy). [View the full poster (Italian) ↗](https://fuochiallavorati.it/fuochi.jpg)
 
 ## Our fire deserves to be captured.
 
@@ -158,7 +160,7 @@ Bring the people you love. There is a place for you by the fire.
 
 ### What is on the programme?
 
-6 December: tirata re lo cippo, Christmas tree lighting, a concert, a DJ set, and food and wine stalls. 7 December: neighbourhood bonfires and roaming musicians. 8 December: a photography contest and live music at 18:30 in Piazza A. De Gasperi.
+6 December: tirata re lo cippo, Christmas tree lighting, a concert, a DJ set, and food and wine stalls. 7 December: a charity gathering with Il Pino Irpino at 16:00 in Piazza Alcide De Gasperi, followed by neighbourhood bonfires and roaming musicians. 8 December: a photography contest and live music at 18:30 in Piazza A. De Gasperi.
 
 ### Where can I find all the details?
 
